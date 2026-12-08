@@ -1,0 +1,21 @@
+{
+  "rows": 42534,
+  "sheets": 35,
+  "month_min": "1992-01-01",
+  "month_max": "2026-09-01",
+  "status_counts": {
+    "OK": 41392,
+    "Suppressed (S)": 710,
+    "Not available (NA)": 432
+  },
+  "other_status": 0,
+  "dup_keys": 0,
+  "months": 417,
+  "missing_calendar_months": [],
+  "total_check_pairs": 2094,
+  "total_check_max_abs_diff": 0.0,
+  "total_check_pairs_diff_gt_1": 0,
+  "prelim_months": [
+    "2026-09"
+  ]
+}
